@@ -1,7 +1,6 @@
 <% layout("/layouts/boilerplate") %>
 
-<script>    // map.js file mai hum ye map token access kar sake isiliye ye script mai humne ye likha hai
-    const mapToken = "<%= process.env.MAP_TOKEN %>";
+<script>
     const listing = <%- JSON.stringify(listing) %>;
 </script>
 
@@ -117,7 +116,7 @@
     </div>
 
     <div class="col-6 offset-3 mb-3">
-        <h3>Where you'll be</h3>
+        <h3></h3>
         <div id="map"></div>
     </div>
 
